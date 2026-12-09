@@ -1,4 +1,5 @@
-<div align="center"> 
+
+<div align="center">
 
 ![Header Background](https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:0F172A,100:000000&height=220&section=header&text=Guman%20Rajpurohit&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40)
 
@@ -36,6 +37,16 @@ A continuous loop of structural compilation and spatial processing. The architec
 | **Tesla** | Telemetry Confirmed |
 | **Mercedes-Benz** | Sequence Logged |
 | **NASA** | Spatial Recognition Achieved |
+
+---
+
+### VULNERABILITY RESEARCH
+
+| CVE Identifier | Classification | Severity |
+| :--- | :--- | :--- |
+| **[CVE-2026-147279](https://www.cve.org/CVERecord?id=CVE-2026-147279)** | Authorization Bypass — Atom | ![HIGH](https://img.shields.io/badge/HIGH-7.4-050505?style=flat-square) |
+
+*Published by VulnCheck · CVE Numbering Authority (CNA)*
 
 ---
 
